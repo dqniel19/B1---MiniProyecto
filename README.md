@@ -153,7 +153,7 @@ println(mostrar(procesar_mensaje("hola", 200, cifrado_xor)))         // Excepci�
 println(mostrar(procesar_mensaje("Ñaño", 5, cifrado_xor)))           // Excepción controlada: Carácter fuera de tabla ASCII estándar: 'Ñ'
 ```
 
-
+![Salida de consola con pruebas y manejo de errores](Capturas/Captura.png)
 
 ---
 
